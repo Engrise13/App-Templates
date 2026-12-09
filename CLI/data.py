@@ -1,1 +1,1 @@
-# stores shared constants and dictionaries
+# stores data such as text prompts and dictionaries
