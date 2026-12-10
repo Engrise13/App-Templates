@@ -9,10 +9,10 @@ a collection of python app templates. the CLI template uses rich for an interact
 
 ## quick start
 
-from the project root, install rich and run the CLI template.
+from the project root, install the dependencies and run the CLI template.
 
 ```bash
-python -m pip install rich
+python -m pip install -r requirements.txt
 python CLI/main.py
 ```
 
@@ -27,11 +27,7 @@ choose `first` and enter `hello` to see it in the `first result` panel. choose `
 
 [`functions/ai_calls.py`](functions/ai_calls.py) provides Ollama and OpenAI calls that validate model JSON against `OutputSchema`. `temperature` is required for both calls.
 
-install the dependencies and run either example from the project root.
-
-```bash
-python -m pip install -r requirements.txt
-```
+after installing the dependencies, run either example from the project root.
 
 start Ollama and install the example model with `ollama pull qwen3.5:4b`.
 
